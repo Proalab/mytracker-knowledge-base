@@ -12,6 +12,18 @@ description: Learn how to do thing in MileView Mileage Tracker
 
 ## Basics
 
+{% content-ref url="what-is-mileview-mileage-tracker/" %}
+[what-is-mileview-mileage-tracker](what-is-mileview-mileage-tracker/)
+{% endcontent-ref %}
+
+{% content-ref url="limits-and-requirements.md" %}
+[limits-and-requirements.md](limits-and-requirements.md)
+{% endcontent-ref %}
+
+{% content-ref url="how-to-contact-us.md" %}
+[how-to-contact-us.md](how-to-contact-us.md)
+{% endcontent-ref %}
+
 ## Guides
 
 Follow our handy guides to get started on the basics as quickly as possible:
@@ -19,55 +31,3 @@ Follow our handy guides to get started on the basics as quickly as possible:
 ## FAQ
 
 Read our FAQ to understand how MileView works:
-
-## Subscription Management <a href="#subscription-management" id="subscription-management"></a>
-
-What to do if you have issues with your subscription:
-
-{% content-ref url="subscription-management/mileview-mileage-tracker-does-not-recognize-my-subscription.md" %}
-[mileview-mileage-tracker-does-not-recognize-my-subscription.md](subscription-management/mileview-mileage-tracker-does-not-recognize-my-subscription.md)
-{% endcontent-ref %}
-
-{% content-ref url="how-to-upgrade-downgrade-your-mileview-mileage-tracker-subscription.md" %}
-[how-to-upgrade-downgrade-your-mileview-mileage-tracker-subscription.md](how-to-upgrade-downgrade-your-mileview-mileage-tracker-subscription.md)
-{% endcontent-ref %}
-
-{% content-ref url="what-payment-methods-are-supported.md" %}
-[what-payment-methods-are-supported.md](what-payment-methods-are-supported.md)
-{% endcontent-ref %}
-
-{% content-ref url="how-to-change-or-add-a-payment-method.md" %}
-[how-to-change-or-add-a-payment-method.md](how-to-change-or-add-a-payment-method.md)
-{% endcontent-ref %}
-
-{% content-ref url="how-can-i-get-a-receipt-for-my-purchase.md" %}
-[how-can-i-get-a-receipt-for-my-purchase.md](how-can-i-get-a-receipt-for-my-purchase.md)
-{% endcontent-ref %}
-
-{% content-ref url="why-cant-i-buy-a-subscription.md" %}
-[why-cant-i-buy-a-subscription.md](why-cant-i-buy-a-subscription.md)
-{% endcontent-ref %}
-
-{% content-ref url="how-to-cancel-your-mileview-mileage-tracker-subscription.md" %}
-[how-to-cancel-your-mileview-mileage-tracker-subscription.md](how-to-cancel-your-mileview-mileage-tracker-subscription.md)
-{% endcontent-ref %}
-
-{% content-ref url="how-can-i-get-a-refund.md" %}
-[how-can-i-get-a-refund.md](how-can-i-get-a-refund.md)
-{% endcontent-ref %}
-
-{% content-ref url="use-mileview-mileage-tracker-on-multiple-devices.md" %}
-[use-mileview-mileage-tracker-on-multiple-devices.md](use-mileview-mileage-tracker-on-multiple-devices.md)
-{% endcontent-ref %}
-
-{% content-ref url="does-the-app-support-family-sharing-on-ios.md" %}
-[does-the-app-support-family-sharing-on-ios.md](does-the-app-support-family-sharing-on-ios.md)
-{% endcontent-ref %}
-
-{% content-ref url="ive-been-double-charged.md" %}
-[ive-been-double-charged.md](ive-been-double-charged.md)
-{% endcontent-ref %}
-
-{% content-ref url="special-pricing-for-non-profit-organizations-and-volunteers.md" %}
-[special-pricing-for-non-profit-organizations-and-volunteers.md](special-pricing-for-non-profit-organizations-and-volunteers.md)
-{% endcontent-ref %}

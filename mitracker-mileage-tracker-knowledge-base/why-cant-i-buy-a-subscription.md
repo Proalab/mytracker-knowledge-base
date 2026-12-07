@@ -1,20 +1,17 @@
 # Why can't I buy a subscription?
 
-There are multiple reasons why you can't buy a subscription. The most obvious are:&#x20;
+To buy a subscription, open **Settings** and, in the **Subscription** section, tap **Unlock History**. MileView also offers it when you open a closed month or create a report for it.
 
-* There is not enough money in your account to buy a subscription.
-* There is something wrong with your Payment Method.
+If the purchase doesn't go through, check the most common reasons first:
 
-Please check none of the above applied to you, and if everything looks good, please check if there is any specific issue related to your App Store. The most common store problems are below:
+* There is not enough money in your account.
+* Something is wrong with your [payment method](how-to-change-or-add-a-payment-method.md).
+* MileView couldn't load the plans. Check your internet connection and open the screen again.
+* Your family organizer needs to approve the purchase (Ask to Buy). Once they approve it, your history opens.
 
-### **Apple App Store (iPhone, iPad)** <a href="#ios-iphone-or-ipad" id="ios-iphone-or-ipad"></a>
+If none of these applies, check your App Store account:
 
-* Your App Store account is not allowed to make an in-app purchase ([https://support.apple.com/en-us/HT204396](https://support.apple.com/en-us/HT204396))
-* You use a different Apple ID account for purchases, which has its own limitations or issues ([https://support.apple.com/en-us/HT207937](https://support.apple.com/en-us/HT207937)). &#x20;
+* Your App Store account is not allowed to make in-app purchases ([https://support.apple.com/en-us/HT204396](https://support.apple.com/en-us/HT204396)).
+* You use a different Apple ID for purchases, which has its own limitations or issues ([https://support.apple.com/en-us/HT207937](https://support.apple.com/en-us/HT207937)).
 
-### Google Play Store (Android)
-
-* Your payment method is likely wrong. [Please make sure your payment method is not expired](how-to-change-or-add-a-payment-method.md).
-* Please make sure your account has not been blocked or restricted by Google.
-
-Each and every case has its own way of resolving it. If you have been facing any of these issues, please refer to the official Apple App Store and Google Play Store documentation to resolve them.
+Each case has its own way of resolving it. Check the official Apple documentation, or [contact us](how-to-contact-us.md).
