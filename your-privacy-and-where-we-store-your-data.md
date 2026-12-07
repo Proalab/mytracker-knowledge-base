@@ -1,21 +1,27 @@
 ---
-description: Where do we store your data.
+description: Where do we store your drives, places and all your data?
 ---
 
 # Your privacy and where we store your data
 
-At MileView Mileage Tracker, your privacy is our top priority. We firmly believe that your data belongs to you and should remain accessible only to you.&#x20;
+We, the MileView team, care about your privacy. We believe all your data belongs to you and shouldn't be accessed by anyone except you.
 
-**Where is your data stored?**&#x20;
+## Where are my drives stored?
 
-All your data—like tracked routes, reports, and settings—is securely stored on your device in local storage. It cannot be accessed by other apps unless you explicitly allow it.&#x20;
+MileView records your drives on your iPhone and sends them to your MileView account on our servers. That's where your mileage log lives: we match the drives to roads, find addresses, classify drives with your rules and build your reports. Your drives, vehicles, places, working hours and reports stay in your account, so you don't lose them when you change or reinstall your phone.
 
-**Stopping tracking anytime**
+Your iPhone keeps only what it needs to record: the drive in progress and the drives it hasn't sent yet.
 
-We understand there are times when tracking isn’t appropriate (maybe you are a secret agent with “00” designations). That’s why you can pause tracking with just one button press.&#x20;
+We do not sell your data or share it with third parties for their own marketing. MileView has no ads and no analytics. To learn what data we collect and how we process it, read our [Privacy Policy](https://www.mileview.io/privacy-policy).
 
-**Sensitive data when sharing tracks**&#x20;
+## Pausing drive detection
 
-When sharing reports and tracks, it’s possible to unintentionally share sensitive data like personal addresses or secret locations. To protect yourself and others, always review and clean up the data before sharing. Share only what’s absolutely necessary.&#x20;
+There are times when you don't want MileView to record your drives. On the **Drives** screen, tap the **Auto** button (top right) and choose **Pause**: MileView stops detecting drives, and the button shows **Paused**. To turn detection back on, tap it again and choose **Auto**.
 
-We take privacy seriously—we never sell your data or statistics to third parties. Your data safety is and will always remain a core focus for us.
+## Deleting your account
+
+To delete your account and your data, open **Settings** > **Account** > **Delete Account**. If you change your mind, sign in to the same account within 30 days to restore it.
+
+## Sensitive data
+
+When you share a mileage report, you also share the addresses and times of your drives with the people you send it to. Check the report before you send it and share only what's really needed.

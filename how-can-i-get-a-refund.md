@@ -1,29 +1,27 @@
 ---
-description: How to get a refund after cancelling the subscription or the free trial
+description: How to get a refund if you were charged after canceling your subscription
 ---
 
 # How can I get a refund?
 
-If you were charged after canceling the subscription or forgot to cancel your free trial and have been charged, you might be eligible for a refund.
+If you were charged after canceling your subscription, you might be eligible for a refund.
 
 You might be eligible for a refund if:
 
 1. You did not refund an application subscription before (this should be your first application refund).
 2. The time between the subscription charge date and your refund request date is no longer than seven (7) days.
-3. You did not use application premium features between the subscription charge date and your refund request date.
+3. You did not use the subscription between the charge date and your refund request date.
 
-Please keep in mind **if you cancel a subscription and request a refund, you will not be able to use the application's premium features**.
+Keep in mind: **after a refund, the months you paid for are closed again**, as if you never paid for them.
 
 {% hint style="warning" %}
-We do not store your credit card details and do not charge your bank account directly. All purchases on iPhone or iPad go through the Apple App Store, and all purchases on Android devices are handled by Google Play Market.
+We do not store your credit card details and do not charge your bank account directly. All purchases in MileView go through the Apple App Store.
 {% endhint %}
 
-**Unfortunately, we can't issue refunds from our end**, as we don't have any direct control over refunds, but you can follow the instructions below to apply for a refund on the Apple App Store or Google Play Store.
+**Unfortunately, we can't issue refunds from our end**, as we don't have any direct control over refunds. You can apply for a refund with Apple: [here are the instructions](https://support.apple.com/en-us/HT204084). Apple reviews each case individually.
 
-### **Apple App Store (iPhone, iPad)** <a href="#apple-app-store" id="apple-app-store"></a>
+While your subscription is active, you can also open this page from MileView: open **Settings** and tap **Request a Refund**.
 
-[Here are the instructions](https://support.apple.com/en-us/HT204084) on how you can apply for a refund on the Apple app store. Apple will review each case individually.
-
-### Google Play Store (Android) <a href="#h_4f481eb860" id="h_4f481eb860"></a>
-
-If you were charged in the past 48 hours, Google will most likely refund the charges right away. If the charge was more than 48 hours ago, Google will consider your refund request, depending on the circumstances. You can [submit a refund request here](https://support.google.com/googleplay/answer/2479637?hl=en).
+{% hint style="info" %}
+If you don't want to be charged again, also [cancel your subscription](how-to-cancel-your-mileview-mileage-tracker-subscription.md): a refund doesn't cancel it.
+{% endhint %}

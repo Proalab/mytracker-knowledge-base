@@ -1,17 +1,19 @@
 # What if the app is crashing
 
-## iOS
+If MileView freezes, crashes or doesn't work, try these steps:
 
-If the app is freezing, crashing, or not working, please try to reinstall the app. When reinstalling the app, make sure you're logged in to the correct Apple ID account. You might need to restore your purchase when reinstalling the app on your iPhone.&#x20;
+1. Close MileView and open it again.
+2. Install the latest version of MileView from the App Store and the latest iOS version.
+3. If nothing helps, [contact us](how-to-contact-us.md) (**Settings** > **Support** > **Talk to Us**) and describe what you did before the crash.
 
-## Android
+When MileView crashes, it sends us a crash report automatically the next time you open the app, so we can find and fix the problem.
 
-If the app is freezing, crashing, or not working, please try to clear the app cache and app data or reinstall the app. When reinstalling the app, make sure you're logged in to the correct Google Account.&#x20;
+## Can I reinstall the app?
 
-If you have a Samsung phone you can follow this instruction - [https://www.samsung.com/us/support/answer/ANS00077611/](https://www.samsung.com/us/support/answer/ANS00077611/)
-
-If you have a Xiaomi phone you can follow this instruction - [https://xiaomiui.net/how-to-clear-cache-on-your-android-device-5119/](https://xiaomiui.net/how-to-clear-cache-on-your-android-device-5119/)&#x20;
+Yes. Your drives, vehicles, places and reports are stored in your MileView account, so after you reinstall the app and sign in with the same account, they are back.
 
 {% hint style="warning" %}
-Please keep in mind that some tracked routes or routes in progress could be deleted from your phone after you delete the application if they have not been synced yet.
+A drive is sent to your account shortly after MileView records it. Drives that haven't been sent yet are kept only on your iPhone, for example when you were offline. Before you delete the app, open MileView with an internet connection for a minute so it can send everything it recorded. If you delete the app earlier, unsent drives are lost.
 {% endhint %}
+
+After reinstalling, sign in with the same account you used before. If you sign in with a different email address, you get a new, empty account.

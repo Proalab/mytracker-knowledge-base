@@ -1,13 +1,20 @@
 ---
-description: or migrate subscription from one device to another
+description: or move MileView to a new iPhone
 ---
 
 # Use MileView Mileage Tracker on multiple devices
 
-It's possible to use MileView on multiple devices. To set up a second device, you need to log in with the Apple ID or Google account you used to initially subscribe to MileView.
+Your drives, vehicles, places and reports are stored in your MileView account, not on your phone. To use MileView on a new iPhone:
 
-After logging in with the correct account, you need to either [restore the subscription](subscription-management/mileview-mileage-tracker-does-not-recognize-my-subscription.md#ios-iphone-or-ipad) on an iOS device or verify it on your Android device. Please check the instructions on how to do that [here](subscription-management/mileview-mileage-tracker-does-not-recognize-my-subscription.md).
+1. Install MileView from the App Store.
+2. Sign in with the same account you used before (email, Apple or Google, with the same email address).
 
-Keep in mind that **you can't share an account with another driver**. it's not possible to use different routes on multiple devices at the same time except if you have a business subscription (that supports route sharing between devices).
+Your log is there right away. Before you stop using the old iPhone, open MileView on it with an internet connection, so it sends the drives it hasn't sent yet.
 
-If you'd like to [change your payment method](how-to-change-or-add-a-payment-method.md) or [cancel the subscription](how-to-cancel-your-mileview-mileage-tracker-subscription.md) later, you'll need to do that on the platform you've originally subscribed to (iOS or Android).
+{% hint style="info" %}
+MileView records drives with the phone you carry in the car, so keep it signed in on that phone. MileView is made for iPhone; there is no app for Android or iPad.
+{% endhint %}
+
+Keep in mind that **you can't share an account with another driver**: drives from different people would end up in one log. Each driver needs their own account.
+
+If you sign in to a different account on the same iPhone, MileView asks first and then removes the previous account's data from the phone, including drives it hasn't sent yet. The drives already in that account are safe.

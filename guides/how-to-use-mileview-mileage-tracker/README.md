@@ -1,2 +1,2 @@
-# How to use MyWay Mileage Tracker
+# How to use MileView Mileage Tracker
 
