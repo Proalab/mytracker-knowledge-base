@@ -1,2 +1,0 @@
-# Drive detection best practices
-
