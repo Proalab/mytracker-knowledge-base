@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: MileView Mileage Tracker Knowledge Base
+  structure:
+    - type: space
+      key: space-1
+      title: MileView Mileage Tracker Knowledge Base
+      path: mitracker-mileage-tracker-knowledge-base
+      default: true
+      content:
+        directory: ./mitracker-mileage-tracker-knowledge-base
